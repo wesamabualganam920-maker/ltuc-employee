@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>StudySync | Student Checklist</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>StudySync</h1>
+        <p>Your Ultimate Study Task Companion</p>
+    </header>
+
+    <main class="main-container">
+        <!-- Dashboard Section -->
+        <section class="dashboard">
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Focus Subject</h3>
+                <p id="focusSubject">-</p>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="task-form-wrapper">
+            <h2>Add New Task</h2>
+            <form id="taskForm">
+                <div class="input-group">
+                    <input type="text" id="subject" placeholder="Subject (e.g. Maths, CS)" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="task" placeholder="What needs to be done?" required>
+                </div>
+                <div class="input-group">
+                    <input type="date" id="dueDate" required>
+                </div>
+                <button type="submit" class="btn-primary" id="submitBtn">Add Task</button>
+            </form>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="filters">
+            <h2>My Tasks</h2>
+            <input type="text" id="searchTask" class="search-input" placeholder="Search by subject...">
+        </section>
+
+        <!-- Tasks Container -->
+        <div id="taskList" class="task-list">
+            <!-- Tasks will be injected here as cards -->
+        </div>
+    </main>
+
+    <div id="toast-container"></div>
+
+    <footer>
+        &copy; 2026 StudySync App | Built with HTML, CSS & JS
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
